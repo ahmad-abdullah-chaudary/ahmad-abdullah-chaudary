@@ -9,9 +9,9 @@
 
 ```javascript
 const developer = {
-  name: "Your Name",
+  name: "Ahmad Abdullah Chaudary",
   title: "Full-Stack Developer",
-  location: "Your Location",
+  location: "Dipalpur, Punjab, Pakistan",
   passions: ["Building Scalable Solutions", "Clean Code", "Open Source"],
   currentlyWorkingOn: "Exciting Projects",
   openTo: ["Collaboration", "Freelance Work", "New Opportunities"]
