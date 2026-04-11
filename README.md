@@ -70,10 +70,10 @@ I'm a passionate developer with expertise in building modern, scalable web appli
 
 | Platform | Link |
 |----------|------|
-| 🌐 **Portfolio** | [Your Portfolio](https://yourportfolio.com) |
-| 💼 **LinkedIn** | [Connect on LinkedIn](https://linkedin.com/in/yourprofile) |
-| 📧 **Email** | [Send Email](mailto:your.email@example.com) |
-| 🐦 **Twitter** | [@yourhandle](https://twitter.com/yourhandle) |
+| 🌐 **Portfolio** | [Your Portfolio](https://linqiby.web.app) |
+| 💼 **LinkedIn** | [Connect on LinkedIn](https://linkedin.com/in/ahmadabdullahchaudary) |
+| 📧 **Email** | [Send Email](mailto:ahmadabdullahchaudary@gmail.com) |
+| 🐦 **Twitter** | [@yourhandle](https://twitter.com/ahmad_ch4572) |
 
 ---
 
