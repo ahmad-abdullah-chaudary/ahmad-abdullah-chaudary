@@ -11,12 +11,12 @@
 <!-- Profile Views -->
 <img src="https://komarev.com/ghpvc/?username=chaudaryglobal&label=Profile+Views&color=blueviolet&style=for-the-badge"/>
 &nbsp;
-<a href="https://github.com/chaudaryglobal?tab=followers">
-<img src="https://img.shields.io/github/followers/chaudaryglobal?label=Followers&style=for-the-badge&color=236ad3&logo=github&logoColor=white"/>
+<a href="https://github.com/ahmad-abdullah-chaudary?tab=followers">
+<img src="https://img.shields.io/github/followers/ahmad-abdullah-chaudary?label=Followers&style=for-the-badge&color=236ad3&logo=github&logoColor=white"/>
 </a>
 &nbsp;
-<a href="https://github.com/chaudaryglobal?tab=stars">
-<img src="https://img.shields.io/github/stars/chaudaryglobal?label=Stars+Earned&style=for-the-badge&color=ffd700&logo=github&logoColor=white"/>
+<a href="https://github.com/ahmad-abdullah-chaudary?tab=stars">
+<img src="https://img.shields.io/github/stars/ahmad-abdullah-chaudary?label=Stars+Earned&style=for-the-badge&color=ffd700&logo=github&logoColor=white"/>
 </a>
 &nbsp;
 <img src="https://img.shields.io/badge/Open%20to%20Work-Available%20Now%20✅-22c55e?style=for-the-badge"/>
@@ -34,7 +34,7 @@
 <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" height="32"/>
 </a>
 &nbsp;
-<a href="https://github.com/chaudaryglobal">
+<a href="https://github.com/ahmad-abdullah-chaudary">
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" height="32"/>
 </a>
 &nbsp;
@@ -89,7 +89,7 @@ const ahmad: FullStackEngineer = {
   location:   "Pakistan 🇵🇰",
   email:      "ahmadabdullahchaudary@gmail.com",
   linkedin:   "linkedin.com/in/ahmadabdullahchaudary",
-  github:     "github.com/chaudaryglobal",
+  github:     "github.com/ahmad-abdullah-chaudary",
 
   // ─── What I Build ──────────────────────────────────────────────────────────
   builds: {
@@ -219,7 +219,7 @@ const ahmad: FullStackEngineer = {
 
 <div align="center">
 
-<img width="72%" src="https://streak-stats.demolab.com/?user=chaudaryglobal&theme=tokyonight&hide_border=true&fire=a855f7&ring=a855f7&currStreakLabel=a855f7&sideLabels=a855f7&dates=8b949e"/>
+<img width="72%" src="https://streak-stats.demolab.com/?user=ahmad-abdullah-chaudary&theme=tokyonight&hide_border=true&fire=a855f7&ring=a855f7&currStreakLabel=a855f7&sideLabels=a855f7&dates=8b949e"/>
 
 <br/><br/>
 </div>
@@ -338,7 +338,7 @@ A cutting-edge productivity platform engineered for speed with smart automation,
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=chaudaryglobal&theme=tokyo-night&bg_color=1a1b27&color=a855f7&line=a855f7&point=ffffff&area=true&hide_border=true&area_color=a855f715"/>
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=ahmad-abdullah-chaudary&theme=tokyo-night&bg_color=1a1b27&color=a855f7&line=a855f7&point=ffffff&area=true&hide_border=true&area_color=a855f715"/>
 
 </div>
 
@@ -436,7 +436,7 @@ Learning & Experimenting:
 
 <br/><br/>
 
-<a href="https://github.com/chaudaryglobal">
+<a href="https://github.com/ahmad-abdullah-chaudary">
   <img src="https://img.shields.io/badge/GitHub-Follow%20@chaudaryglobal-181717?style=for-the-badge&logo=github&logoColor=white" height="40"/>
 </a>
 
