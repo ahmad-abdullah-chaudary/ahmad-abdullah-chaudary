@@ -437,7 +437,7 @@ Learning & Experimenting:
 <br/><br/>
 
 <a href="https://github.com/ahmad-abdullah-chaudary">
-  <img src="https://img.shields.io/badge/GitHub-Follow%20@ahmad-abdullah-chaudary-181717?style=for-the-badge&logo=github&logoColor=white" height="40"/>
+  <img src="https://img.shields.io/badge/GitHub-Follow%20@ahmad-abdullah-chaudary?style=for-the-badge&logo=github&logoColor=white" height="40"/>
 </a>
 
 <br/><br/>
