@@ -219,12 +219,6 @@ const ahmad: FullStackEngineer = {
 
 <div align="center">
 
-<img height="195" src="https://github-readme-stats.vercel.app/api?username=chaudaryglobal&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true&rank_icon=github&title_color=a855f7&icon_color=a855f7&text_color=c9d1d9&bg_color=1a1b27"/>
-&nbsp;&nbsp;
-<img height="195" src="https://github-readme-stats.vercel.app/api/top-langs/?username=chaudaryglobal&layout=donut&theme=tokyonight&hide_border=true&langs_count=10&title_color=a855f7&text_color=c9d1d9&bg_color=1a1b27"/>
-
-<br/><br/>
-
 <img width="72%" src="https://streak-stats.demolab.com/?user=chaudaryglobal&theme=tokyonight&hide_border=true&fire=a855f7&ring=a855f7&currStreakLabel=a855f7&sideLabels=a855f7&dates=8b949e"/>
 
 <br/><br/>
