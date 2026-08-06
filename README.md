@@ -222,21 +222,6 @@ const ahmad: FullStackEngineer = {
 <img width="72%" src="https://streak-stats.demolab.com/?user=chaudaryglobal&theme=tokyonight&hide_border=true&fire=a855f7&ring=a855f7&currStreakLabel=a855f7&sideLabels=a855f7&dates=8b949e"/>
 
 <br/><br/>
-
-<img width="100%" src="https://github-profile-trophy.vercel.app/?username=chaudaryglobal&theme=tokyonight&no-frame=true&margin-w=10&column=7&title=Stars,Followers,Commits,Repositories,MultipleLang,PullRequest,Issues"/>
-
-</div>
-
----
-
-## 🌟 Featured Projects
-
-<div align="center">
-
-<a href="https://github.com/chaudaryglobal/provoice-studio">
-<img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=chaudaryglobal&repo=provoice-studio&theme=tokyonight&hide_border=true&title_color=a855f7&icon_color=a855f7&text_color=c9d1d9&bg_color=1a1b27"/>
-</a>
-
 </div>
 
 ---
