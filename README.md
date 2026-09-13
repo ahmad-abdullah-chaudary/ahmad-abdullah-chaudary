@@ -130,7 +130,7 @@ const ahmad: FullStackEngineer = {
 
 ---
 
-## 🛠️ Complete Tech Arsenal
+## 🛠️ Technologies I Have Ever Used
 
 <div align="center">
 
