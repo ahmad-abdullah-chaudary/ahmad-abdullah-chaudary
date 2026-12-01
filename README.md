@@ -26,7 +26,7 @@
 <br/><br/>
 
 <!-- Social Links Row 1 -->
-<a href="https://www.linkedin.com/in/ahmadabdullahchaudary">
+<a href="https://www.linkedin.com/in/ahmad-abdullah-chaudary">
 <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" height="32"/>
 </a>
 &nbsp;
@@ -88,7 +88,7 @@ const ahmad: FullStackEngineer = {
   title:      "Full-Stack Engineer · AI Builder · Product Creator",
   location:   "Pakistan 🇵🇰",
   email:      "ahmadabdullahchaudary@gmail.com",
-  linkedin:   "linkedin.com/in/ahmadabdullahchaudary",
+  linkedin:   "linkedin.com/in/ahmad-abdullah-chaudary",
   github:     "github.com/ahmad-abdullah-chaudary",
 
   // ─── What I Build ──────────────────────────────────────────────────────────
@@ -424,7 +424,7 @@ Learning & Experimenting:
 
 <br/>
 
-<a href="https://www.linkedin.com/in/ahmadabdullahchaudary">
+<a href="https://www.linkedin.com/in/ahmad-abdullah-chaudary">
   <img src="https://img.shields.io/badge/LinkedIn-Connect%20with%20Me-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" height="40"/>
 </a>
 
