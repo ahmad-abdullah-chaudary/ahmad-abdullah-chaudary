@@ -46,7 +46,7 @@
 <img src="https://img.shields.io/badge/DownloaderBro-22c55e?style=for-the-badge&logo=googlechrome&logoColor=white" height="32"/>
 </a>
 &nbsp;
-<a href="https://zarviq.site">
+<a href="https://mecvian.com">
 <img src="https://img.shields.io/badge/Zarviq-f97316?style=for-the-badge&logo=googlechrome&logoColor=white" height="32"/>
 </a>
 
@@ -299,7 +299,7 @@ Download video, audio & media from virtually any platform — fast, browser-base
 ### ⚡ Zarviq
 **High-Performance Tech & Productivity Platform**
 
-A cutting-edge productivity platform engineered for speed with smart automation, modern UX, and real-time capabilities.
+An Agency built to deliver high end custom CAD and Solid Works Designs to companies.
 
 ![Next.js](https://img.shields.io/badge/Next.js-000?style=flat-square&logo=nextdotjs&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white)
